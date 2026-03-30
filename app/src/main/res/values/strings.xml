@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">firstapp</string>
+    <string name="first_android_app">first android app!</string>
+    <string name="enter_your_name">enter your name</string>
+    <string name="show_name">show name</string>
+    <string-array name="arrspn">
+        <item>java</item>
+        <item>python</item>
+        <item>C#</item>
+        <item>C++</item>
+    </string-array>
+</resources>
